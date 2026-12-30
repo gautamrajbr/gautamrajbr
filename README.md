@@ -1,73 +1,32 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/hero-dark.svg" />
-  <img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/hero-light.svg" width="100%" alt="Gautam Raj, lead full-stack developer. I catch what breaks quietly. A ledger shows a row of payments made and a row of webhooks received: one went missing, and was found and recovered." />
-</picture>
+<a href="https://gautamraj-portfolio.netlify.app/"><img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/hero.svg" width="100%" alt="Gautam Raj B R, lead full stack developer from Calicut, Kerala. From insight to impact." /></a>
+
+<p align="center">
+  <a href="https://gautamraj-portfolio.netlify.app/">[ Portfolio ]</a> &nbsp;
+  <a href="mailto:gautamrajbr@gmail.com">[ Email me ]</a>
 </p>
 
-I'm Gautam Raj B R, a lead full-stack developer. I build websites, mobile apps and the backends behind them, mostly with TypeScript, Node.js and PostgreSQL.
+<a href="https://gautamraj-portfolio.netlify.app/"><img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/work.svg" width="100%" alt="My work: a spinning wheel of live sites. Offside Arena, Buyt, Nivo Water, Cranche, Travlounge and Flavormart." /></a>
 
-I like the problems nobody sees until they cost money: the webhook that never arrived, the order that was paid for but never placed, the AI bill that keeps growing.
-
-**I'm open to new work.** Tell me what you're building or what keeps breaking: [gautamrajbr@gmail.com](mailto:gautamrajbr@gmail.com)
-
-## Hookwarden
-
-**It finds the orders and payments that quietly went wrong.** You write down what must always be true, such as "every paid order has a supplier order within 15 minutes". Hookwarden keeps checking it across your database, payment provider and partners, and shows the proof when something breaks.
-
-<p>
-<a href="https://github.com/gautamrajbr/Hookwarden">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/hookwarden-dark.png" />
-    <img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/hookwarden-light.png" width="100%" alt="Hookwarden screen for one order: five steps, one of which failed and was fixed after approval" />
-  </picture>
-</a>
+<p align="center">
+  <a href="https://offside-arena-preview.netlify.app/">[ Offside Arena ]</a> &nbsp;
+  <a href="https://buytstore.in/">[ Buyt ]</a> &nbsp;
+  <a href="https://nivo-water.netlify.app/">[ Nivo Water ]</a> &nbsp;
+  <a href="https://crache-chicken.netlify.app/">[ Cranche ]</a> &nbsp;
+  <a href="https://travlounge.com/">[ Travlounge ]</a> &nbsp;
+  <a href="https://www.flavormart.in/">[ Flavormart ]</a>
 </p>
 
-- Recovers webhooks the payment provider never sent
-- Fixes nothing by itself: a second person has to approve every fix
-- More than 300 automated tests, including 12 that break things on purpose against a real Postgres
-- One TypeScript service and one Postgres database, with no Redis or Kafka
+<a href="https://travlounge.com/"><img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/why.svg" width="100%" alt="Why they need me, at Travlounge: people stay 30% longer, pages open 35% faster, new screens take 40% less time, and there is 25% less network traffic." /></a>
 
-[See the code](https://github.com/gautamrajbr/Hookwarden) or run the whole demo on your laptop with `npm install && npm run demo`. It is pre-1.0: so far it has been tested against a mock Razorpay, not live payments.
+<a href="https://github.com/gautamrajbr/Hookwarden"><img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/hookwarden.svg" width="100%" alt="Hookwarden finds the orders and payments that quietly went wrong. One TypeScript service, one Postgres database." /></a>
 
-## maxtok
+<a href="https://github.com/gautamrajbr/maxtok"><img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/maxtok.svg" width="100%" alt="maxtok makes Claude Code cost less. The same 8 small bug fixes on Opus went from $2.74 to $0.89, and all 8 passed." /></a>
 
-**It makes Claude Code cheaper to run.** Claude Code sends a big block of text again on every turn. maxtok removes the parts you don't use, shortens long command output, and can undo every setting it changes.
-
-<p>
-<a href="https://github.com/gautamrajbr/maxtok">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/maxtok-dark.svg" />
-    <img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/maxtok-light.svg" width="100%" alt="Tokens Claude Code sends before any work: 43.3k without maxtok, 13.9k with maxtok tune" />
-  </picture>
-</a>
+<p align="center">
+  <a href="https://github.com/gautamrajbr/Hookwarden">[ Hookwarden ]</a> &nbsp;
+  <a href="https://github.com/gautamrajbr/maxtok">[ maxtok ]</a>
 </p>
 
-In my benchmark of 8 small bug-fix tasks on Opus, the cost went from $2.74 to $0.89, and all 8 tasks passed both times. It has no dependencies, no account and no tracking.
+<img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/tools.svg" width="100%" alt="What I build with: TypeScript, React, Next.js, React Native, Flutter, Tailwind, GSAP, Node.js, PostgreSQL, Python, FastAPI, Django, GraphQL, REST, Cloudflare, AWS, Firebase, Docker and Claude Code." />
 
-[See the code and the full benchmark](https://github.com/gautamrajbr/maxtok)
-
-## What I can help you with
-
-| You need | I can build |
-| :-- | :-- |
-| A website or web app | The front end, backend, database and hosting, handled together |
-| A mobile app | Android and iOS apps with React Native and Expo |
-| Payments that add up | Webhook handling, retries, missing-payment checks and alerts |
-| A backend you can trust | APIs, job queues and PostgreSQL design, tested against real failures |
-| AI tools that cost less | Claude Code plugins, hooks and measured cost reduction |
-| A clean way to ship | Docker, Terraform, GitHub Actions, and monitoring with Prometheus and Grafana |
-
-## Tools I use
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/tools-dark.svg" />
-  <img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/tools-light.svg" width="100%" alt="Apps: React Native, Expo, Tailwind CSS. Backend: TypeScript, Node.js, Fastify, Express. Data: PostgreSQL, Supabase, Firebase. Shipping: Docker, Terraform, GitHub Actions. Watching: Prometheus, Grafana, OpenTelemetry." />
-</picture>
-</p>
-
-## Work with me
-
-Email me at [gautamrajbr@gmail.com](mailto:gautamrajbr@gmail.com) with a few lines about the project.
+<a href="mailto:gautamrajbr@gmail.com"><img src="https://raw.githubusercontent.com/gautamrajbr/gautamrajbr/main/assets/contact.svg" width="100%" alt="Bring me the hard one. Email gautamrajbr@gmail.com." /></a>
